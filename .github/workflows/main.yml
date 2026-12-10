@@ -3,12 +3,12 @@ on:
   workflow_dispatch:
     inputs:
       server_name:
-        description: '区服名称-必须（必须是英文字母！例如 Bilibili，台服和外服请使用XAPK AL JMBQ Build Work）'
+        description: 'Bilibili'
         required: true
         type: string
         default: ''
       download_url:
-        description: 'APK下载链接（只能填入直链，最好使用国外云盘的直链，例如Google云盘）'
+        description: 'https://pkg.biligame.com/games/blhx_9.8.3_202611161705_20261126_043553_abcf8.apk'
         required: true
         type: string
         default: ''
